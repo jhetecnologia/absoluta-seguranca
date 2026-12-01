@@ -1545,3 +1545,76 @@ footer {
         transition-duration: .01ms !important;
     }
 }
+
+/* =========================================
+   RODAPÉ — AJUSTE DE ALINHAMENTO
+========================================= */
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.2fr repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 28px;
+}
+
+.footer-column {
+    min-width: 0;
+}
+
+/* Logo sem deformação */
+.footer-brand {
+    display: flex;
+    align-items: flex-start;
+}
+
+.footer-brand img,
+.footer-logo {
+    display: block;
+    width: 170px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* Links das redes sociais */
+.footer-column a {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+    .footer-content {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px;
+    }
+}
+
+/* Celular */
+@media (max-width: 650px) {
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-brand img,
+    .footer-logo {
+        width: 160px;
+    }
+}
+
+@media (max-width: 420px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+}
