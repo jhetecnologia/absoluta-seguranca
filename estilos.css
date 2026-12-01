@@ -1,3 +1,4 @@
+
 :root {
     --azul-principal: #173B63;
     --azul-escuro: #102B49;
@@ -1086,53 +1087,99 @@ button {
 
 
 /* =========================================================
-   15. RODAPÉ
+   15. RODAPÉ — DESIGN PROFISSIONAL
 ========================================================= */
 
 footer {
-    padding-top: 72px;
+    position: relative;
+    overflow: hidden;
+    padding-top: 76px;
     background: #0E1C2B;
     color: var(--branco);
 }
 
 .footer-content {
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 45px;
-
-    padding-bottom: 55px;
+    grid-template-columns: 1.55fr repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 34px;
+    padding-bottom: 58px;
 }
 
+.footer-column {
+    min-width: 0;
+}
+
+/* Marca */
+
 .footer-brand {
-    max-width: 350px;
+    display: block;
+    max-width: 310px;
 }
 
 .footer-logo {
-    width: 125px;
-    margin-bottom: 22px;
+    display: block;
+    width: 150px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 22px;
+    object-fit: contain;
+    object-position: left center;
 }
 
-.footer-content p {
-    color: rgba(255, 255, 255, .69);
+.footer-brand p {
+    max-width: 290px;
+    color: rgba(255, 255, 255, .72);
     font-size: 12px;
-    line-height: 1.85;
+    line-height: 1.9;
 }
+
+.footer-brand-highlight {
+    margin-top: 17px;
+    color: #C6DDEF !important;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.75;
+}
+
+/* Títulos das colunas */
 
 .footer-content h3 {
-    margin-bottom: 20px;
+    position: relative;
+    display: block;
+    width: fit-content;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
 
-    color: var(--branco);
-    font-size: 15px;
+    color: #FFFFFF;
+    font-size: 14px;
     font-weight: 700;
+    letter-spacing: .2px;
 }
+
+.footer-content h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    height: 2px;
+    border-radius: 3px;
+    background: #75A9D1;
+}
+
+/* Links */
 
 .footer-content a {
     display: block;
     width: fit-content;
-    margin-bottom: 12px;
+    max-width: 100%;
+    margin-bottom: 13px;
 
     color: rgba(255, 255, 255, .72);
     font-size: 12px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
 
     transition:
         color var(--transicao),
@@ -1141,24 +1188,31 @@ footer {
 
 .footer-content a:hover {
     color: #C6E2F5;
-    transform: translateX(3px);
+    transform: translateX(4px);
 }
 
-.footer-brand-highlight {
-    margin-top: 14px;
-    color: #D5E7F5 !important;
-    font-weight: 600;
+/* Textos informativos */
+
+.footer-column > p {
+    margin-bottom: 12px;
+    color: rgba(255, 255, 255, .72);
+    font-size: 12px;
+    line-height: 1.8;
 }
+
+/* Base do rodapé */
 
 .footer-bottom {
     padding: 23px 5%;
-    border-top: 1px solid rgba(255, 255, 255, .11);
+    border-top: 1px solid rgba(255, 255, 255, .10);
+    background: rgba(0, 0, 0, .12);
     text-align: center;
 }
 
 .footer-bottom p {
-    color: rgba(255, 255, 255, .55);
+    color: rgba(255, 255, 255, .54);
     font-size: 11px;
+    line-height: 1.8;
 }
 
 
@@ -1369,8 +1423,15 @@ footer {
         gap: 16px;
     }
 
+    /* Rodapé em tablets: três colunas */
     .footer-content {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 34px 25px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+        max-width: 440px;
     }
 }
 
@@ -1508,18 +1569,43 @@ footer {
         font-size: 12px;
     }
 
+    /* Rodapé em celulares: marca em cima e quatro colunas em grade */
     .footer-content {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        padding-bottom: 40px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 20px;
+        padding-bottom: 42px;
     }
 
     .footer-brand {
+        grid-column: 1 / -1;
         max-width: 100%;
+    }
+
+    .footer-logo {
+        width: 140px;
+        margin-bottom: 18px;
+    }
+
+    .footer-content h3 {
+        margin-bottom: 20px;
+        font-size: 13px;
+    }
+
+    .footer-content a {
+        margin-bottom: 11px;
+        font-size: 11px;
+    }
+
+    .footer-content p {
+        font-size: 11px;
     }
 
     .footer-bottom {
         padding: 20px 5%;
+    }
+
+    .footer-bottom p {
+        font-size: 10px;
     }
 
     .whatsapp-flutuante {
@@ -1532,7 +1618,23 @@ footer {
 
 
 /* =========================================================
-   21. ACESSIBILIDADE E MOVIMENTO REDUZIDO
+   21. TELAS MUITO ESTREITAS
+========================================================= */
+
+@media (max-width: 380px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 27px;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+}
+
+
+/* =========================================================
+   22. ACESSIBILIDADE E MOVIMENTO REDUZIDO
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1543,78 +1645,5 @@ footer {
         animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: .01ms !important;
-    }
-}
-
-/* =========================================
-   RODAPÉ — AJUSTE DE ALINHAMENTO
-========================================= */
-
-.footer-content {
-    display: grid;
-    grid-template-columns: 1.2fr repeat(4, minmax(0, 1fr));
-    align-items: start;
-    gap: 28px;
-}
-
-.footer-column {
-    min-width: 0;
-}
-
-/* Logo sem deformação */
-.footer-brand {
-    display: flex;
-    align-items: flex-start;
-}
-
-.footer-brand img,
-.footer-logo {
-    display: block;
-    width: 170px;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    object-position: left center;
-}
-
-/* Links das redes sociais */
-.footer-column a {
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-}
-
-/* Tablet */
-@media (max-width: 1100px) {
-    .footer-content {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 30px;
-    }
-}
-
-/* Celular */
-@media (max-width: 650px) {
-    .footer-content {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 28px 20px;
-    }
-
-    .footer-brand {
-        grid-column: 1 / -1;
-    }
-
-    .footer-brand img,
-    .footer-logo {
-        width: 160px;
-    }
-}
-
-@media (max-width: 420px) {
-    .footer-content {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-brand {
-        grid-column: auto;
     }
 }
