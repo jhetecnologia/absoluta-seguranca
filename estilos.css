@@ -1,8 +1,4 @@
 
-/* =========================
-   VARIÁVEIS GLOBAIS
-========================== */
-
 :root {
     --azul-principal: #173B63;
     --azul-escuro: #102B49;
@@ -20,7 +16,6 @@
     --sombra-card: 0 12px 32px rgba(16, 43, 73, 0.07);
     --raio-card: 16px;
 }
-
 
 /* =========================
    RESET E CONFIGURAÇÕES
@@ -71,7 +66,6 @@ button:disabled {
     cursor: not-allowed;
 }
 
-
 /* =========================
    CONTAINER
 ========================== */
@@ -80,7 +74,6 @@ button:disabled {
     width: min(1180px, 92%);
     margin: 0 auto;
 }
-
 
 /* =========================
    CABEÇALHO
@@ -181,7 +174,6 @@ button:disabled {
     cursor: pointer;
 }
 
-
 /* =========================
    BOTÕES
 ========================== */
@@ -225,7 +217,6 @@ button:disabled {
 .btn-cta:focus-visible {
     outline-color: #8CCEFF;
 }
-
 
 /* =========================
    HERO
@@ -347,7 +338,6 @@ button:disabled {
     font-size: 18px;
 }
 
-
 /* =========================
    TÍTULOS DAS SEÇÕES
 ========================== */
@@ -386,7 +376,6 @@ button:disabled {
     color: var(--texto-secundario);
     font-size: 16px;
 }
-
 
 /* =========================
    BENEFÍCIOS
@@ -455,7 +444,6 @@ button:disabled {
     font-size: 14px;
     line-height: 1.7;
 }
-
 
 /* =========================
    SERVIÇO PRINCIPAL
@@ -537,7 +525,6 @@ button:disabled {
     color: #0F763E;
     font-weight: 800;
 }
-
 
 /* =========================
    OUTROS SERVIÇOS
@@ -629,7 +616,6 @@ button:disabled {
     color: #0A5D99;
     text-decoration: underline;
 }
-
 
 /* =========================
    PROTEÇÃO DA FAMÍLIA
@@ -791,7 +777,6 @@ button:disabled {
     background: #FFFFFF;
 }
 
-
 /* =========================
    GALERIA
 ========================== */
@@ -831,7 +816,6 @@ button:disabled {
 .galeria-item:hover img {
     transform: scale(1.035);
 }
-
 
 /* =========================
    SOBRE A EMPRESA
@@ -911,7 +895,6 @@ button:disabled {
     font-size: 14px;
 }
 
-
 /* =========================
    COMO FUNCIONA
 ========================== */
@@ -962,7 +945,6 @@ button:disabled {
     font-size: 14px;
     line-height: 1.7;
 }
-
 
 /* =========================
    PERGUNTAS FREQUENTES
@@ -1039,7 +1021,6 @@ button:disabled {
     line-height: 1.7;
 }
 
-
 /* =========================
    CHAMADA PARA AÇÃO
 ========================== */
@@ -1075,33 +1056,144 @@ button:disabled {
     font-size: 16px;
 }
 
-
 /* =========================
-   RODAPÉ
+   RODAPÉ - ABSOLUTA SEGURANÇA
 ========================== */
 
-footer {
-    padding-top: 60px;
-
+.footer {
+    padding: 0;
     color: #FFFFFF;
     background: #0E1C2B;
 }
 
+/* Área de destaque */
+
+.footer-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    padding: 65px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.footer-cta-text {
+    max-width: 680px;
+}
+
+.footer-eyebrow {
+    display: inline-block;
+    margin-bottom: 15px;
+
+    color: #9FC7E8;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.footer-cta h2 {
+    margin-bottom: 18px;
+
+    color: #FFFFFF;
+
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+.footer-cta-text p {
+    max-width: 560px;
+
+    color: #C5D2DF;
+
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.footer-cta-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    flex-shrink: 0;
+}
+
+.footer-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+
+    min-height: 58px;
+    padding: 16px 25px;
+
+    color: #FFFFFF;
+    background: #0F763E;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.footer-cta-button:hover {
+    color: #FFFFFF;
+    background: #0B5D32;
+    transform: translateY(-3px);
+}
+
+.footer-cta-button span {
+    font-size: 19px;
+}
+
+.footer-cta-note {
+    color: #AAB9C8;
+    font-size: 12px;
+}
+
+/* Conteúdo principal */
+
 .footer-content {
     display: grid;
-    grid-template-columns: 1.2fr 1fr 1.6fr 1fr 0.9fr;
-    align-items: start;
-    gap: 28px;
 
-    padding-bottom: 45px;
+    grid-template-columns:
+        1.35fr
+        0.9fr
+        1.35fr
+        1fr
+        0.9fr;
+
+    align-items: start;
+    gap: 35px;
+
+    padding: 55px 0;
 }
 
 .footer-column {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+
     min-width: 0;
     gap: 10px;
+}
+
+.footer-column h3 {
+    margin-bottom: 12px;
+
+    color: #FFFFFF;
+
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 1.5;
 }
 
 .footer-logo {
@@ -1111,82 +1203,112 @@ footer {
     max-width: 100%;
     height: auto;
 
-    margin-bottom: 4px;
-}
-
-.footer-column h3 {
-    margin-bottom: 5px;
-
-    color: #FFFFFF;
-
-    font-size: 16px;
-    font-weight: 700;
-    line-height: 1.5;
+    margin-bottom: 12px;
 }
 
 .footer-column p {
-    color: #D1DCE7;
+    color: #C5D2DF;
 
-    font-size: 14px;
-    line-height: 1.7;
+    font-size: 13px;
+    line-height: 1.8;
 
     overflow-wrap: anywhere;
+}
+
+.footer-brand > p {
+    max-width: 250px;
+}
+
+.footer-brand-highlight {
+    margin-top: 8px;
+
+    color: #9FC7E8 !important;
+    font-weight: 600;
 }
 
 .footer-column a {
     display: inline-flex;
     align-items: center;
 
-    min-height: 44px;
+    min-height: 36px;
     max-width: 100%;
 
-    color: #D1DCE7;
+    color: #C5D2DF;
 
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.6;
 
     overflow-wrap: anywhere;
-    text-underline-offset: 4px;
 
-    transition: color 0.2s ease;
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
 }
 
 .footer-column a:hover {
     color: #FFFFFF;
+    transform: translateX(3px);
     text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
-.footer-column a:focus-visible {
-    color: #FFFFFF;
+.footer-info-label {
+    margin-top: 8px;
 
-    outline: 2px solid #B9DDF5;
-    outline-offset: 3px;
-    border-radius: 2px;
+    color: #91A8BC;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
 }
+
+.footer-location-note {
+    margin-top: 8px;
+
+    color: #91A8BC;
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+/* Parte inferior */
 
 .footer-bottom {
-    padding: 22px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
 
-    border-top: 1px solid #526273;
+    padding: 23px 0;
 
-    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .footer-bottom p {
-    margin-bottom: 6px;
+    color: #AAB9C8;
 
-    color: #D1DCE7;
-
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.7;
-
-    overflow-wrap: anywhere;
 }
 
-.footer-bottom p:last-child {
-    margin-bottom: 0;
+.footer-bottom a {
+    display: inline-flex;
+    align-items: center;
+
+    min-height: 40px;
+
+    color: #C5D2DF;
+
+    font-size: 12px;
+
+    transition: color 0.2s ease;
 }
 
+.footer-bottom a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
 
 /* =========================
    WHATSAPP FLUTUANTE
@@ -1231,12 +1353,12 @@ footer {
     outline-offset: 4px;
 }
 
-
 /* =========================
    TABLETS E TELAS MÉDIAS
 ========================== */
 
 @media (max-width: 1000px) {
+
     .header {
         padding: 0 5%;
     }
@@ -1272,21 +1394,23 @@ footer {
         grid-row: span 1;
     }
 
-    /* Rodapé em três colunas */
-
     .footer-content {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         column-gap: 28px;
         row-gap: 32px;
     }
-}
 
+    .footer-cta {
+        gap: 30px;
+    }
+}
 
 /* =========================
    CELULARES E TABLETS
 ========================== */
 
 @media (max-width: 768px) {
+
     html {
         scroll-padding-top: 82px;
     }
@@ -1408,14 +1532,37 @@ footer {
     .servico-card:hover {
         transform: none;
     }
-}
 
+    .footer-cta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 28px;
+        padding: 50px 0;
+    }
+
+    .footer-cta h2 {
+        font-size: 34px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px 25px;
+        padding: 45px 0;
+    }
+
+    .footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
 
 /* =========================
    CELULARES
 ========================== */
 
 @media (max-width: 520px) {
+
     .container {
         width: 90%;
     }
@@ -1499,56 +1646,55 @@ footer {
         grid-auto-rows: 250px;
     }
 
-    /* Rodapé organizado em uma coluna */
+    .footer-cta {
+        padding: 42px 0;
+    }
+
+    .footer-cta h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .footer-cta-text p {
+        font-size: 14px;
+    }
+
+    .footer-cta-button {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .footer-cta-action {
+        width: 100%;
+    }
 
     .footer-content {
         grid-template-columns: minmax(0, 1fr);
-        gap: 28px;
-        padding-bottom: 35px;
+        gap: 30px;
+        padding: 40px 0;
+    }
+
+    .footer-brand > p {
+        max-width: 320px;
     }
 
     .footer-bottom {
-        padding: 20px 5%;
+        padding: 20px 0;
     }
 
-    .faq summary {
-        padding: 19px 48px 19px 18px;
-        font-size: 15px;
-    }
-
-    .faq summary::after {
-        right: 18px;
-    }
-
-    .faq p {
-        padding: 0 18px 20px;
+    .footer-bottom p {
+        font-size: 11px;
     }
 
     .whatsapp-flutuante {
         right: 16px;
         bottom: 16px;
-
-        width: 54px;
-        height: 54px;
-    }
-}
-
-
-/* =========================
-   ACESSIBILIDADE: MOVIMENTO
-========================== */
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
+        width: 56px;
+        height: 56px;
     }
 
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
+    .whatsapp-flutuante img {
+        width: 29px;
+        height: 29px;
     }
 }
