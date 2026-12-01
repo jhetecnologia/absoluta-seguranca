@@ -1,3 +1,4 @@
+
 :root {
     --azul-principal: #173B63;
     --azul-escuro: #102B49;
@@ -83,19 +84,15 @@ button {
     top: 0;
     left: 0;
     z-index: 1000;
-
     width: 100%;
     height: 82px;
     padding: 0 5%;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 30px;
-
     background: rgba(23, 59, 99, .97);
     box-shadow: 0 4px 22px rgba(8, 29, 52, .14);
-
     transition:
         background var(--transicao),
         box-shadow var(--transicao);
@@ -122,11 +119,9 @@ button {
 .header nav a {
     position: relative;
     padding: 8px 0;
-
     color: var(--branco);
     font-size: 13px;
     font-weight: 600;
-
     transition: color var(--transicao);
 }
 
@@ -135,10 +130,8 @@ button {
     position: absolute;
     left: 0;
     bottom: 0;
-
     width: 0;
     height: 2px;
-
     background: #BBD9F0;
     transition: width var(--transicao);
 }
@@ -163,19 +156,14 @@ button {
     align-items: center;
     justify-content: center;
     gap: 9px;
-
     border: 0;
     border-radius: 9px;
-
     background: var(--whatsapp);
     color: var(--branco);
-
     font-family: inherit;
     font-size: 14px;
     font-weight: 700;
-
     cursor: pointer;
-
     transition:
         transform var(--transicao),
         background var(--transicao),
@@ -220,14 +208,11 @@ button {
 .hero {
     position: relative;
     isolation: isolate;
-
     min-height: 700px;
     margin-top: 82px;
     padding: 90px 0;
-
     display: flex;
     align-items: center;
-
     background-color: var(--azul-escuro);
     background-image: url("imagens/rede na sacada da praia.webp");
     background-size: cover;
@@ -239,7 +224,6 @@ button {
     position: absolute;
     inset: 0;
     z-index: -1;
-
     background:
         linear-gradient(
             90deg,
@@ -253,21 +237,17 @@ button {
 .hero-content {
     position: relative;
     z-index: 1;
-
     width: min(1180px, 90%);
     max-width: 760px;
     margin-left: 5%;
     margin-right: auto;
-
     color: var(--branco);
-
     animation: heroEntrada .8s ease both;
 }
 
 .hero-label {
     display: inline-block;
     margin-bottom: 22px;
-
     color: #D4E8F7;
     font-size: 12px;
     font-weight: 800;
@@ -278,7 +258,6 @@ button {
 .hero h1 {
     max-width: 750px;
     margin-bottom: 24px;
-
     color: var(--branco);
     font-size: clamp(40px, 5.2vw, 68px);
     font-weight: 800;
@@ -289,7 +268,6 @@ button {
 .hero p {
     max-width: 680px;
     margin-bottom: 30px;
-
     color: rgba(255, 255, 255, .91);
     font-size: 17px;
     line-height: 1.85;
@@ -311,7 +289,6 @@ button {
     align-items: center;
     gap: 10px;
     margin-top: 27px;
-
     color: rgba(255, 255, 255, .92);
     font-size: 13px;
     font-weight: 600;
@@ -336,7 +313,6 @@ button {
 .section-label {
     display: inline-block;
     margin-bottom: 13px;
-
     color: var(--azul-principal);
     font-size: 11px;
     font-weight: 800;
@@ -346,7 +322,6 @@ button {
 
 .section-heading h2 {
     margin-bottom: 17px;
-
     color: var(--azul-escuro);
     font-size: clamp(29px, 4vw, 43px);
     font-weight: 800;
@@ -379,13 +354,10 @@ button {
 .beneficio {
     position: relative;
     padding: 34px 24px;
-
     background: var(--branco);
     border: 1px solid var(--borda-suave);
     border-radius: var(--raio-medio);
-
     text-align: center;
-
     transition:
         transform var(--transicao),
         box-shadow var(--transicao),
@@ -402,18 +374,14 @@ button {
     width: 58px;
     height: 58px;
     margin: 0 auto 21px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     border-radius: 16px;
     background: var(--azul-claro);
     color: var(--azul-principal);
-
     font-size: 23px;
     font-weight: 700;
-
     transition:
         background var(--transicao),
         color var(--transicao),
@@ -428,7 +396,6 @@ button {
 
 .beneficio h3 {
     margin-bottom: 12px;
-
     color: var(--azul-escuro);
     font-size: 16px;
     font-weight: 700;
@@ -465,10 +432,8 @@ button {
     width: 100%;
     height: 510px;
     object-fit: cover;
-
     border-radius: var(--raio-grande);
     box-shadow: var(--sombra-media);
-
     transition: transform .5s ease;
 }
 
@@ -482,7 +447,6 @@ button {
 
 .servico-texto h2 {
     margin-bottom: 22px;
-
     color: var(--azul-escuro);
     font-size: clamp(31px, 4vw, 47px);
     font-weight: 800;
@@ -492,7 +456,6 @@ button {
 
 .servico-texto p {
     margin-bottom: 18px;
-
     color: var(--texto-secundario);
     font-size: 14px;
     line-height: 1.9;
@@ -508,7 +471,6 @@ button {
     align-items: center;
     gap: 12px;
     margin-bottom: 13px;
-
     color: var(--texto-principal);
     font-size: 14px;
     font-weight: 600;
@@ -538,11 +500,9 @@ button {
 
 .servico-card {
     overflow: hidden;
-
     background: var(--branco);
     border: 1px solid var(--borda-suave);
     border-radius: var(--raio-medio);
-
     transition:
         transform var(--transicao),
         box-shadow var(--transicao),
@@ -559,7 +519,6 @@ button {
     width: 100%;
     height: 245px;
     object-fit: cover;
-
     transition: transform .6s ease;
 }
 
@@ -573,7 +532,6 @@ button {
 
 .servico-card h3 {
     margin-bottom: 12px;
-
     color: var(--azul-escuro);
     font-size: 19px;
     font-weight: 700;
@@ -581,7 +539,6 @@ button {
 
 .servico-card p {
     margin-bottom: 20px;
-
     color: var(--texto-secundario);
     font-size: 13px;
     line-height: 1.8;
@@ -591,11 +548,9 @@ button {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-
     color: var(--azul-principal);
     font-size: 13px;
     font-weight: 800;
-
     transition: gap var(--transicao), color var(--transicao);
 }
 
@@ -623,7 +578,6 @@ button {
 
 .familia-texto h2 {
     margin-bottom: 22px;
-
     color: var(--azul-escuro);
     font-size: clamp(31px, 4vw, 46px);
     font-weight: 800;
@@ -633,7 +587,6 @@ button {
 
 .familia-texto p {
     margin-bottom: 18px;
-
     color: var(--texto-secundario);
     font-size: 14px;
     line-height: 1.9;
@@ -641,13 +594,14 @@ button {
 
 .familia-imagem {
     width: 100%;
+    min-width: 0;
 }
 
 .familia-carrossel {
     position: relative;
     width: 100%;
     overflow: hidden;
-
+    touch-action: pan-y;
     border-radius: var(--raio-grande);
     background: var(--azul-claro);
     box-shadow: var(--sombra-media);
@@ -656,19 +610,18 @@ button {
 .familia-slides {
     display: flex;
     width: 100%;
-    transition: transform .5s ease;
+    transition: transform .55s cubic-bezier(.22, .61, .36, 1);
+    will-change: transform;
 }
 
 .familia-slide {
-    display: none;
+    display: block;
+    flex: 0 0 100%;
     min-width: 100%;
 }
 
-.familia-slide.ativo {
-    display: block;
-}
-
 .familia-slide img {
+    display: block;
     width: 100%;
     height: 490px;
     object-fit: cover;
@@ -678,25 +631,18 @@ button {
     position: absolute;
     top: 50%;
     z-index: 5;
-
     width: 44px;
     height: 44px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     transform: translateY(-50%);
-
     border: 1px solid rgba(255, 255, 255, .25);
     border-radius: 50%;
-
     background: rgba(16, 43, 73, .82);
     color: var(--branco);
-
     font-size: 20px;
     cursor: pointer;
-
     transition:
         background var(--transicao),
         transform var(--transicao);
@@ -720,10 +666,8 @@ button {
     left: 50%;
     bottom: 18px;
     z-index: 5;
-
     display: flex;
     gap: 8px;
-
     transform: translateX(-50%);
 }
 
@@ -731,13 +675,10 @@ button {
     width: 9px;
     height: 9px;
     padding: 0;
-
     border: 0;
     border-radius: 50%;
-
     background: rgba(255, 255, 255, .6);
     cursor: pointer;
-
     transition:
         width var(--transicao),
         background var(--transicao);
@@ -781,7 +722,6 @@ button {
     width: 100%;
     height: 100%;
     object-fit: cover;
-
     transition: transform .65s ease;
 }
 
@@ -810,10 +750,8 @@ button {
     width: 100%;
     height: 510px;
     object-fit: cover;
-
     border-radius: var(--raio-grande);
     box-shadow: var(--sombra-media);
-
     transition: transform .5s ease;
 }
 
@@ -823,7 +761,6 @@ button {
 
 .sobre-texto h2 {
     margin-bottom: 24px;
-
     color: var(--azul-escuro);
     font-size: clamp(31px, 4vw, 46px);
     font-weight: 800;
@@ -833,7 +770,6 @@ button {
 
 .sobre-texto p {
     margin-bottom: 18px;
-
     color: var(--texto-secundario);
     font-size: 14px;
     line-height: 1.9;
@@ -843,13 +779,10 @@ button {
     display: flex;
     flex-direction: column;
     gap: 6px;
-
     margin-top: 28px;
     padding: 22px 24px;
-
     border-left: 4px solid var(--azul-principal);
     border-radius: 0 var(--raio-pequeno) var(--raio-pequeno) 0;
-
     background: var(--branco);
     box-shadow: var(--sombra-suave);
 }
@@ -882,13 +815,10 @@ button {
 
 .passo {
     padding: 35px 26px;
-
     text-align: center;
-
     border: 1px solid var(--borda-suave);
     border-radius: var(--raio-medio);
     background: var(--branco);
-
     transition:
         transform var(--transicao),
         box-shadow var(--transicao);
@@ -903,22 +833,18 @@ button {
     width: 62px;
     height: 62px;
     margin: 0 auto 22px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     border-radius: 18px;
     background: var(--azul-principal);
     color: var(--branco);
-
     font-size: 20px;
     font-weight: 800;
 }
 
 .passo h3 {
     margin-bottom: 12px;
-
     color: var(--azul-escuro);
     font-size: 18px;
     font-weight: 700;
@@ -948,11 +874,9 @@ button {
 .faq details {
     overflow: hidden;
     margin-bottom: 13px;
-
     border: 1px solid var(--borda-suave);
     border-radius: 11px;
     background: var(--branco);
-
     transition:
         border-color var(--transicao),
         box-shadow var(--transicao);
@@ -966,11 +890,9 @@ button {
 .faq summary {
     position: relative;
     padding: 21px 58px 21px 24px;
-
     color: var(--azul-escuro);
     font-size: 14px;
     font-weight: 700;
-
     list-style: none;
     cursor: pointer;
 }
@@ -984,11 +906,9 @@ button {
     position: absolute;
     top: 50%;
     right: 24px;
-
     color: var(--azul-principal);
     font-size: 23px;
     font-weight: 400;
-
     transform: translateY(-50%);
 }
 
@@ -998,7 +918,6 @@ button {
 
 .faq details p {
     padding: 0 24px 23px;
-
     color: var(--texto-secundario);
     font-size: 13px;
     line-height: 1.85;
@@ -1012,17 +931,14 @@ button {
 .cta {
     position: relative;
     overflow: hidden;
-
     padding: 100px 20px;
     text-align: center;
-
     background:
         linear-gradient(
             125deg,
             var(--azul-escuro),
             var(--azul-principal)
         );
-
     color: var(--branco);
 }
 
@@ -1030,13 +946,10 @@ button {
 .cta::after {
     content: "";
     position: absolute;
-
     width: 300px;
     height: 300px;
-
     border: 1px solid rgba(255, 255, 255, .09);
     border-radius: 50%;
-
     pointer-events: none;
 }
 
@@ -1057,10 +970,8 @@ button {
 .cta h2 {
     position: relative;
     z-index: 1;
-
     max-width: 800px;
     margin: 0 auto 20px;
-
     color: var(--branco);
     font-size: clamp(30px, 4vw, 47px);
     font-weight: 800;
@@ -1070,10 +981,8 @@ button {
 .cta p {
     position: relative;
     z-index: 1;
-
     max-width: 650px;
     margin: 0 auto 30px;
-
     color: rgba(255, 255, 255, .85);
     font-size: 15px;
     line-height: 1.8;
@@ -1086,7 +995,7 @@ button {
 
 
 /* =========================================================
-   15. RODAPÉ — DESIGN PROFISSIONAL
+   15. RODAPÉ
 ========================================================= */
 
 footer {
@@ -1108,8 +1017,6 @@ footer {
 .footer-column {
     min-width: 0;
 }
-
-/* Marca */
 
 .footer-brand {
     display: block;
@@ -1141,45 +1048,33 @@ footer {
     line-height: 1.75;
 }
 
-/* Títulos das colunas */
-
 .footer-content h3 {
     position: relative;
     display: block;
     width: fit-content;
     margin-bottom: 25px;
-    padding-bottom: 12px;
-
+    padding-bottom: 0;
     color: #FFFFFF;
     font-size: 14px;
     font-weight: 700;
     letter-spacing: .2px;
 }
 
+/* Títulos sem linhas decorativas */
 .footer-content h3::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 30px;
-    height: 2px;
-    border-radius: 3px;
-    background: #75A9D1;
+    display: none;
+    content: none;
 }
-
-/* Links */
 
 .footer-content a {
     display: block;
     width: fit-content;
     max-width: 100%;
     margin-bottom: 13px;
-
     color: rgba(255, 255, 255, .72);
     font-size: 12px;
     line-height: 1.7;
     overflow-wrap: anywhere;
-
     transition:
         color var(--transicao),
         transform var(--transicao);
@@ -1190,16 +1085,22 @@ footer {
     transform: translateX(4px);
 }
 
-/* Textos informativos */
-
 .footer-column > p {
     margin-bottom: 12px;
     color: rgba(255, 255, 255, .72);
     font-size: 12px;
+    font-weight: 400;
     line-height: 1.8;
 }
 
-/* Base do rodapé */
+.footer-location-note {
+    display: block;
+    margin-top: 8px;
+    color: rgba(255, 255, 255, .72);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.8;
+}
 
 .footer-bottom {
     padding: 23px 5%;
@@ -1224,22 +1125,16 @@ footer {
     right: 25px;
     bottom: 25px;
     z-index: 999;
-
     width: 58px;
     height: 58px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     border-radius: 50%;
     background: var(--whatsapp);
     color: var(--branco);
-
     font-size: 25px;
-
     box-shadow: 0 8px 25px rgba(0, 0, 0, .2);
-
     transition:
         transform var(--transicao),
         background var(--transicao),
@@ -1340,15 +1235,12 @@ footer {
         position: absolute;
         top: 72px;
         left: 0;
-
         width: 100%;
         padding: 10px 5% 20px;
-
         display: none;
         flex-direction: column;
         align-items: stretch;
         gap: 0;
-
         background: var(--azul-escuro);
         box-shadow: 0 12px 25px rgba(0, 0, 0, .16);
     }
@@ -1422,7 +1314,6 @@ footer {
         gap: 16px;
     }
 
-    /* Rodapé em tablets: três colunas */
     .footer-content {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 34px 25px;
@@ -1568,7 +1459,6 @@ footer {
         font-size: 12px;
     }
 
-    /* Rodapé em celulares: marca em cima e quatro colunas em grade */
     .footer-content {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 30px 20px;
@@ -1595,7 +1485,8 @@ footer {
         font-size: 11px;
     }
 
-    .footer-content p {
+    .footer-content p,
+    .footer-location-note {
         font-size: 11px;
     }
 
@@ -1645,16 +1536,4 @@ footer {
         animation-iteration-count: 1 !important;
         transition-duration: .01ms !important;
     }
-}
-/* Texto de disponibilidade no rodapé */
-.footer-column p {
-    font-size: 14px;
-    font-weight: 400;
-    line-height: 1.6;
-}
-
-/* Títulos do rodapé sem linha decorativa */
-.footer-column h3::after {
-    display: none;
-    content: none;
 }
