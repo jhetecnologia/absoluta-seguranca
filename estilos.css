@@ -1708,3 +1708,156 @@ footer {
         padding: 0 18px 20px;
     }
 }
+
+/* =====================================
+   FAQ - ABSOLUTA SEGURANÇA
+===================================== */
+
+.faq-section {
+    padding: 100px 24px;
+    background: #F5F8FB;
+}
+
+.faq-container {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 80px;
+    align-items: start;
+}
+
+.faq-header {
+    position: sticky;
+    top: 120px;
+}
+
+.faq-header h2 {
+    color: #102B49;
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.15;
+    margin: 18px 0;
+    font-weight: 700;
+}
+
+.faq-header p {
+    color: #596775;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 350px;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    background: #fff;
+    border: 1px solid #E3EAF0;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: border-color .3s ease,
+                box-shadow .3s ease;
+}
+
+.faq-item:hover,
+.faq-item[open] {
+    border-color: #B8CADB;
+    box-shadow: 0 5px 20px rgba(16, 43, 73, .06);
+}
+
+.faq-item summary {
+    position: relative;
+    padding: 22px 58px 22px 24px;
+    color: #173B63;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #EAF2F8;
+    color: #173B63;
+    font-size: 20px;
+    font-weight: 400;
+    transition: all .3s ease;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+    background: #173B63;
+    color: #fff;
+}
+
+.faq-answer {
+    padding: 0 24px 22px;
+    animation: faqFade .3s ease;
+}
+
+.faq-answer p {
+    margin: 0;
+    color: #596775;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+@keyframes faqFade {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .faq-section {
+        padding: 70px 20px;
+    }
+
+    .faq-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .faq-header {
+        position: static;
+    }
+
+    .faq-header p {
+        max-width: 100%;
+    }
+
+    .faq-item summary {
+        padding: 19px 52px 19px 18px;
+        font-size: 14px;
+    }
+
+    .faq-item summary::after {
+        right: 15px;
+    }
+
+    .faq-answer {
+        padding: 0 18px 20px;
+    }
+}
